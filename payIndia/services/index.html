@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services : PayIndia</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./services_style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar Starts-->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <img
+            src="../assets/logo-1.png"
+            alt="Pay India Logo"
+            style="height: 50px"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="/services/">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/about-us/">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/contact-us/">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+        <a
+          href="https://login.payindia.co.in/"
+          class="btn btn-primary sign-in-btn ms-3"
+        >
+          Sign In
+        </a>
+      </div>
+    </nav>
+    <!-- Navbar End-->
+
+    <div
+      class="modal fade"
+      id="signinModal"
+      tabindex="-1"
+      aria-labelledby="signinModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="signinModalLabel">
+              <img
+                src="/assets/logo-1.png"
+                alt="PayIndia Logo"
+                style="height: 30px; margin-right: 10px"
+              />
+              Sign into your account
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="username" class="form-label">Username</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="username"
+                  placeholder="Enter username"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  id="password"
+                  placeholder="Enter password"
+                />
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <a href="#" class="text-danger">Forgot Password?</a>
+                <button type="submit" class="btn btn-danger">Sign In</button>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <p data-bs-dismiss="modal" aria-label="Close">
+              Don't have an account? <a href="#signup">Register</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Page Hero Section -->
+    <section id="services-hero" class="hero-section">
+      <div class="hero-overlay">
+        <div class="container text-center">
+          <h1 class="hero-title">DIGITAL TRANSFORMATION</h1>
+          <p class="hero-subtitle">Live Your Idea With Digital Innovation</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Introduction Section -->
+    <!-- Services Intro Section -->
+    <section id="services-intro" class="intro-section">
+      <div class="container text-center">
+        <h2 class="section-title">OUR SERVICES</h2>
+        <div class="section-underline"></div>
+        <p class="section-subtitle">
+          One App - Multiple Services, Superior Margins, More Earnings
+        </p>
+        <p class="section-text">
+          At PayIndia, we give not just the Best but Legendary satisfaction to
+          our Customers, through Service Excellence.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services List Section -->
+    <section id="services-list" class="services-section">
+      <div class="container">
+        <div id="payout-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/Payout-API.png" alt="PayOut API" />
+          </div>
+          <div id="payout-service" class="service-content">
+            <h3>PayOut Services</h3>
+            <p>Banking Services made easy – anytime, anywhere</p>
+            <ul>
+              <li>
+                Pay India offers a secure Payout API that allows businesses and
+                organizations to programmatically initiate payments or payouts
+                to their customers or partners. Using this API, developers can
+                automate the process of sending money to recipients. The payout
+                API is typically integrated with a payment gateway or processor
+                to handle the transfer of funds. It acts as an interface between
+                the business's software and the payment processor, enabling the
+                initiation, tracking, and reconciliation of payments. Payout
+                APIs are commonly used in e-commerce, marketplaces, and
+                on-demand services where businesses need to make regular
+                payments to multiple recipients.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="bbps-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/BBps-API.png" alt="BBPS" />
+          </div>
+          <div class="service-content">
+            <h3>BBPS</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                The Bharat Bill Payment System (BBPS) is a unified payment
+                system authorized by the Reserve Bank of India (RBI) and driven
+                by the National Payments Corporation of India (NPCI). BBPS
+                allows users to pay various bills such as electricity, telecom,
+                DTH, gas, water, broadband bills, and insurance under one
+                platform.
+              </li>
+              <li>
+                The BBPS API, also known as Bharat Bill Payment System API, is
+                an interoperable bill payment service that enables individuals
+                to pay all utility bills through agents or business
+                correspondents.
+              </li>
+              <li>
+                Pay India provides an API for BBPS, allowing business
+                correspondents or agents to offer bill payment solutions to
+                their customers. The APIs accept payments through multiple modes
+                including net banking, debit cards, credit cards, UPI, and more.
+              </li>
+              <li>
+                BBPS offers bill payment services for various billers across
+                different states, making it a digital platform for paying bills
+                in India. It provides a convenient, fast, and secure bill
+                payment service for all billers in India, allowing individuals
+                to pay their bills anytime and anywhere under one window.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="dmt-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/DMT-API(2).png" alt="PayOut API" />
+          </div>
+          <div class="service-content">
+            <h3>DMT (Domestic Money Transfer)</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                The DMT (Domestic Money Transfer) API is a vital solution for
+                businesses and financial institutions that facilitate domestic
+                money transfers. This API allows seamless integration of money
+                transfer capabilities into various applications, enabling users
+                to send and receive funds quickly and securely.
+              </li>
+              <li>
+                One of the primary benefits of the DMT API is its ease of use.
+                By providing a standardized interface, it simplifies the
+                implementation of money transfer features, allowing developers
+                to integrate them without extensive coding. This accelerates the
+                time-to-market for financial applications and enhances the
+                overall user experience.
+              </li>
+              <li>
+                Security is a critical focus of the DMT API. It typically
+                includes robust encryption and authentication protocols to
+                ensure that transactions are secure and comply with regulatory
+                standards. These builds trust among users and helps mitigate the
+                risk of fraud.
+              </li>
+              <li>
+                DMT API supports real-time transaction processing, which is
+                crucial for customer satisfaction. Users can send and receive
+                money instantly, making it a convenient option for both personal
+                and business transactions.
+              </li>
+              <li>
+                Scalability is another significant advantage. As businesses
+                grow, the DMT API can easily accommodate increased transaction
+                volumes without requiring major system overhauls. This
+                flexibility is essential for adapting to changing market
+                demands.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="merchant-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/Merchant-QR.png" alt="PayOut API" />
+          </div>
+          <div class="service-content">
+            <h3>Merchant QR</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                Merchant QR codes are a modern payment solution designed to
+                facilitate quick and easy transactions between businesses and
+                customers. By generating unique QR codes linked to a merchant's
+                payment gateway, businesses can accept payments through various
+                digital wallets and mobile banking applications, streamlining
+                the payment process.
+              </li>
+              <li>
+                One of the primary benefits of Merchant QR codes is their
+                convenience. Customers can complete transactions by simply
+                scanning the QR code with their smartphones, eliminating the
+                need for cash or physical cards. This ease of use enhances the
+                shopping experience and encourages more customers to opt for
+                digital payments.
+              </li>
+              <li>
+                Security is another significant advantage. Merchant QR codes are
+                typically designed with encryption and authentication features,
+                which help protect against fraudulent activities. Transactions
+                are processed securely, ensuring that sensitive financial
+                information remains safe.
+              </li>
+              <li>
+                Merchant QR codes reduce the need for extensive point-of-sale
+                (POS) systems, which can be costly for small businesses.
+                Instead, they can use a simple QR code displayed at the
+                checkout, significantly lowering overhead costs.
+              </li>
+              <li>
+                Merchant QR codes also enable businesses to track transactions
+                easily, providing valuable insights into sales patterns and
+                customer behaviour. This data can inform marketing strategies
+                and help optimize inventory management.
+              </li>
+              <li>
+                Overall, Merchant QR codes offer a seamless, secure, and
+                cost-effective payment solution that benefits both businesses
+                and consumers, driving the shift toward a cashless economy while
+                enhancing customer satisfaction.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="recharge-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/Recharge-API.png" alt="PayOut API" />
+          </div>
+          <div class="service-content">
+            <h3>Recharge API</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                The Recharge API is a powerful tool designed for businesses that
+                provide mobile top-up and utility bill payment services. It
+                allows seamless integration of recharge functionalities into
+                applications, enabling users to easily add credit to their
+                mobile phones or pay bills directly from their devices.
+              </li>
+              <li>
+                One of the primary benefits of the Recharge API is its
+                convenience. Users can perform transactions anytime and
+                anywhere, eliminating the need to visit physical stores or
+                kiosks. This ease of access enhances customer satisfaction and
+                encourages repeat usage.
+              </li>
+              <li>
+                Security is a critical aspect of the Recharge API. It typically
+                includes robust encryption and secure authentication methods to
+                protect sensitive user data and ensure safe transactions. These
+                builds trust with users and helps prevent fraud.
+              </li>
+              <li>
+                Recharge API supports a wide range of payment options, including
+                credit cards, digital wallets, and bank transfers. This
+                versatility allows businesses to cater to diverse customer
+                preferences, making it easier to reach a broader audience.
+              </li>
+              <li>
+                Recharge API can help businesses streamline operations by
+                automating recharge processes and providing valuable transaction
+                data. This information can inform marketing strategies and
+                improve customer targeting.
+              </li>
+              <li>
+                Overall, the Recharge API empowers businesses to enhance their
+                service offerings, improve user experiences, and drive customer
+                loyalty, making it an essential component of modern digital
+                transactions.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="credit-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img src="../assets/services/DMT-API.png" alt="PayOut API" />
+          </div>
+          <div class="service-content">
+            <h3>Credit Card Bill Payment API</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                The Credit Card Bill Payment API is a vital tool that
+                facilitates seamless and secure payments for credit card bills.
+                By integrating this API, businesses and financial institutions
+                can provide customers with a convenient way to pay their credit
+                card bills directly through their applications or websites.
+              </li>
+              <li>
+                One of the primary benefits of this API is convenience. Users
+                can make payments anytime and anywhere, eliminating the hassle
+                of writing checks or visiting physical bank branches. This ease
+                of use significantly enhances customer satisfaction and
+                encourages timely payments, reducing the likelihood of late
+                fees.
+              </li>
+              <li>
+                Security is a critical focus of the Credit Card Bill Payment
+                API. It typically employs advanced encryption and secure
+                authentication protocols, ensuring that sensitive financial
+                information is protected during transactions. This builds
+                customer trust and helps organizations comply with regulatory
+                standards.
+              </li>
+              <li>
+                API supports multiple payment methods, allowing users to pay
+                through various channels, such as debit cards, bank transfers,
+                or digital wallets. This flexibility caters to diverse customer
+                preferences, making the payment process more accessible.
+              </li>
+              <li>
+                The API also enables real-time processing of transactions,
+                ensuring that payments are reflected instantly in users’
+                accounts. This immediacy improves cash flow management for
+                businesses and provides customers with peace of mind.
+              </li>
+              <li>
+                Overall, the Credit Card Bill Payment API enhances user
+                experience, improves operational efficiency, and fosters
+                financial responsibility among consumers.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="bus-service" class="service-card" data-aos="fade-up">
+          <div class="service-image">
+            <img
+              src="../assets/services/Bus-Booking-API.png"
+              alt="PayOut API"
+            />
+          </div>
+          <div class="service-content">
+            <h3>Bus Booking API</h3>
+            <p>Banking Services made easy - anytime, anywhere</p>
+            <ul>
+              <li>
+                The Bus Booking API is an essential tool for travel agencies,
+                transport companies, and app developers looking to offer
+                seamless bus ticketing services. By integrating this API,
+                businesses can provide users with the ability to search for,
+                book, and manage bus tickets directly from their platforms,
+                enhancing the overall travel experience.
+              </li>
+              <li>
+                One of the primary benefits of the Bus Booking API is
+                convenience. Users can easily check schedules, availability, and
+                fares in real-time, allowing them to make informed decisions
+                quickly. This streamlined process reduces the need for manual
+                searches across multiple platforms, saving users time and
+                effort.
+              </li>
+              <li>
+                Security is also a key advantage. The API typically employs
+                robust encryption and secure payment gateways, ensuring that
+                users' personal and financial information is protected during
+                transactions. This instills confidence in customers, encouraging
+                them to book their travels online.
+              </li>
+              <li>
+                Bus Booking API supports multiple payment methods, catering to
+                various customer preferences, from credit cards to digital
+                wallets. This flexibility makes the booking process more
+                accessible and user-friendly.
+              </li>
+              <li>
+                Bus Booking API supports multiple payment methods, catering to
+                various customer preferences, from credit cards to digital
+                wallets. This flexibility makes the booking process more
+                accessible and user-friendly.
+              </li>
+              <li>
+                Moreover, integrating the Bus Booking API enables businesses to
+                gather valuable analytics on customer behavior, which can inform
+                marketing strategies and improve service offerings.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Add more services here... -->
+      </div>
+    </section>
+
+    <!-- Sign-Up Section -->
+    <section id="signup" class="py-5 bg-dark text-light">
+      <div class="container">
+        <!-- Title -->
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h2 class="display-4 fw-bold">
+            Apply to make PayIndia your Digital Dost
+          </h2>
+          <p class="lead">
+            At PayIndia, we provide legendary satisfaction to our customers
+            through Service Excellence.
+          </p>
+        </div>
+
+        <!-- Distributor/Retailer Buttons -->
+        <div class="text-center mb-5" data-aos="fade-up">
+          <button class="btn btn-outline-light btn-lg me-3">
+            As a Distributor
+          </button>
+          <span>Or</span>
+          <button class="btn btn-outline-danger btn-lg ms-3">
+            As a Retailer
+          </button>
+        </div>
+
+        <!-- Form Section -->
+        <form class="row g-4" data-aos="fade-up">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="First Name*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Last Name*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Mobile Number*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="email"
+              class="form-control form-control-lg"
+              placeholder="Email Address*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Address*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="State*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="City*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Pincode*"
+              required
+            />
+          </div>
+
+          <!-- Terms and Conditions -->
+          <div class="col-md-12 text-center" data-aos="fade-up">
+            <div class="form-check d-inline-block mb-3">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="termsCheck"
+                required
+              />
+              <label class="form-check-label" for="termsCheck">
+                Agree <a href="#" class="text-warning">Terms & Conditions</a>
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="col-md-12 text-center" data-aos="fade-up">
+            <button type="submit" class="btn btn-primary btn-lg">
+              Register now!
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- Logo and Address Section -->
+          <div class="col-md-4 footer-logo">
+            <img src="../assets/logo-1.png" alt="Master Pay Logo" />
+            <p>
+              PayIndia Technologies Ltd.<br />
+              1234, Example Street, City, State - 123456
+            </p>
+            <p><strong>Call:</strong> +91 9315 943 500</p>
+            <p><strong>Email:</strong> payindia84@gmail.com</p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="col-md-2 footer-nav">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/services/">Services</a></li>
+              <li><a href="/about-us/">About Us</a></li>
+              <li><a href="/contact-us/">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Other Links -->
+          <div class="col-md-3 footer-other-links">
+            <h4>Other Links</h4>
+            <ul>
+              <li><a href="#signup">Make PayIndia your Digital Dost</a></li>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions/">Terms & Conditions</a></li>
+              <!-- <li><a href="#">Refund & Cancellation Policy</a></li> -->
+            </ul>
+          </div>
+
+          <!-- Social Media and Download Section -->
+          <div class="col-md-3 footer-social">
+            <h4>Connect with Us</h4>
+            <div class="social-icons mb-3">
+              <a href="#"
+                ><img src="/assets/Facebook.png" style="width: 40px"
+              /></a>
+              <a href="#"
+                ><img src="/assets/LinkedIn.png" style="width: 40px"
+              /></a>
+              <a href="#"><img src="/assets/X.png" style="width: 40px" /></a>
+              <a href="#"
+                ><img src="/assets/Instagram.png" style="width: 40px"
+              /></a>
+            </div>
+            <h4>Download Mobile App</h4>
+            <a
+              href="https://play.google.com/store/search?q=Bos%20pay&c=apps&hl=en"
+              ><img
+                src="../assets/playstore-icon.svg"
+                alt="Google Play Store"
+                class="img-fluid"
+                style="height: 50px"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 PayIndia Technologies Ltd. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        offset: 100,
+        once: true,
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About : PayIndia</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./about.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+
+  <body>
+    <!-- Navbar Starts-->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <img
+            src="../assets/logo-1.png"
+            alt="Pay India Logo"
+            style="height: 50px"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/services/">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="/about-us/">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/contact-us/">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+        <a
+          href="https://login.payindia.co.in/"
+          class="btn btn-primary sign-in-btn ms-3"
+        >
+          Sign In
+        </a>
+      </div>
+    </nav>
+    <!-- Navbar End-->
+
+    <div
+      class="modal fade"
+      id="signinModal"
+      tabindex="-1"
+      aria-labelledby="signinModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="signinModalLabel">
+              <img
+                src="/assets/logo-1.png"
+                alt="PayIndia Logo"
+                style="height: 30px; margin-right: 10px"
+              />
+              Sign into your account
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="username" class="form-label">Username</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="username"
+                  placeholder="Enter username"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  id="password"
+                  placeholder="Enter password"
+                />
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <a href="#" class="text-danger">Forgot Password?</a>
+                <button type="submit" class="btn btn-danger">Sign In</button>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <p data-bs-dismiss="modal" aria-label="Close">
+              Don't have an account? <a href="#signup">Register</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="services-hero" class="hero-section">
+      <div class="hero-overlay">
+        <div class="container text-center">
+          <h1 class="hero-title">Who We are</h1>
+          <p class="hero-subtitle">Leverage Possibilities And Opportunities</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="py-5">
+      <div class="container">
+        <!-- Header Section -->
+        <div class="row mb-5">
+          <div class="col-md-12 text-center" data-aos="fade-up">
+            <h2 class="section-title">OUR SERVICES</h2>
+            <div class="section-underline"></div>
+            <p class="section-subtitle">
+              One App - Multiple Services, Superior Margins, More Earnings
+            </p>
+            <p class="section-text">
+              At PayIndia, we give not just the Best but Legendary satisfaction
+              to our Customers, through Service Excellence.
+            </p>
+          </div>
+        </div>
+
+        <!-- About Details in List Format -->
+        <!-- Key Information Section with Cards -->
+        <section id="key-information" class="py-5 bg-light">
+          <div class="container">
+            <div class="row mb-5 text-center">
+              <div class="col-md-12">
+                <h3 class="mb-4">Key Information</h3>
+              </div>
+            </div>
+
+            <div class="row">
+              <!-- Card 1 -->
+              <div class="col-md-4 mb-4" data-aos="fade-up">
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i class="bi bi-people-fill fs-1 text-danger mb-3"></i>
+                    <h5 class="card-title">B2B2C Model</h5>
+                    <p class="card-text">
+                      We partner with retail stores to offer Assisted Digital
+                      Financial Services across a variety of verticals.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div
+                class="col-md-4 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i
+                      class="bi bi-currency-exchange fs-1 text-danger mb-3"
+                    ></i>
+                    <h5 class="card-title">Financial Services</h5>
+                    <p class="card-text">
+                      Aadhar ATMs, Utility Bill Payments, Mobile & DTH
+                      Recharges, Insurance, and more services are available
+                      through PayIndia.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div
+                class="col-md-4 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i class="bi bi-bag-fill fs-1 text-danger mb-3"></i>
+                    <h5 class="card-title">E-Commerce Partnerships</h5>
+                    <p class="card-text">
+                      We provide services to E-Commerce companies, Hyper Local
+                      Delivery companies, and more, streamlining operations.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <!-- Card 4 -->
+              <div
+                class="col-md-4 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i class="bi bi-phone-fill fs-1 text-danger mb-3"></i>
+                    <h5 class="card-title">Comprehensive Platform</h5>
+                    <p class="card-text">
+                      Our app provides payment services like Bharat QR,
+                      Indo-Nepal Money Remittances, and Travel Bookings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 5 -->
+              <div
+                class="col-md-4 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i class="bi bi-person-fill fs-1 text-danger mb-3"></i>
+                    <h5 class="card-title">User Experience</h5>
+                    <p class="card-text">
+                      We aim to deliver an unmatched user experience through
+                      simple and easy-to-use services accessible anytime,
+                      anywhere.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 6 -->
+              <div
+                class="col-md-4 mb-4"
+                data-aos="fade-up"
+                data-aos-delay="500"
+              >
+                <div class="card h-100 shadow-sm">
+                  <div class="card-body text-center">
+                    <i class="bi bi-building fs-1 text-danger mb-3"></i>
+                    <h5 class="card-title">Retail Empowerment</h5>
+                    <p class="card-text">
+                      We empower retail stores in Tier I, II, III, and rural
+                      areas, transforming them into digital Fintech hubs.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slogan Section -->
+        <div class="row my-5 text-center">
+          <div class="col-md-12" data-aos="fade-up">
+            <blockquote class="blockquote text-danger">
+              <p class="fs-4">
+                Let’s together “move ahead towards Atmanirbhar भारत through
+                Digitalisation by 'Being Digital' now, now, now!”
+              </p>
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Our Values and Purpose Section -->
+        <div class="row" data-aos="fade-up">
+          <!-- Our Values -->
+          <div class="col-md-6 text-center">
+            <div class="p-4 bg-light rounded">
+              <i class="bi bi-people-fill fs-1 text-danger mb-3"></i>
+              <h4>Our Values</h4>
+              <p class="text-muted">
+                Champion has always been a values-driven organization. These
+                values continue to direct our growth, development, and business.
+              </p>
+            </div>
+          </div>
+
+          <!-- Our Purpose -->
+          <div class="col-md-6 text-center">
+            <div class="p-4 bg-light rounded">
+              <i class="bi bi-bullseye fs-1 text-danger mb-3"></i>
+              <h4>Our Purpose</h4>
+              <p class="text-muted">
+                Build and develop the largest hyperlocal fintech network by
+                empowering every retail store through state-of-the-art digital
+                services.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sign-Up Section -->
+    <section id="signup" class="py-5 bg-dark text-light">
+      <div class="container">
+        <!-- Title -->
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h2 class="display-4 fw-bold">
+            Apply to make PayIndia your Digital Dost
+          </h2>
+          <p class="lead">
+            At PayIndia, we provide legendary satisfaction to our customers
+            through Service Excellence.
+          </p>
+        </div>
+
+        <!-- Distributor/Retailer Buttons -->
+        <div class="text-center mb-5" data-aos="fade-up">
+          <button class="btn btn-outline-light btn-lg me-3">
+            As a Distributor
+          </button>
+          <span>Or</span>
+          <button class="btn btn-outline-danger btn-lg ms-3">
+            As a Retailer
+          </button>
+        </div>
+
+        <!-- Form Section -->
+        <form class="row g-4" data-aos="fade-up">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="First Name*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Last Name*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Mobile Number*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="email"
+              class="form-control form-control-lg"
+              placeholder="Email Address*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Address*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="State*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="City*"
+              required
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              placeholder="Pincode*"
+              required
+            />
+          </div>
+
+          <!-- Terms and Conditions -->
+          <div class="col-md-12 text-center" data-aos="fade-up">
+            <div class="form-check d-inline-block mb-3">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="termsCheck"
+                required
+              />
+              <label class="form-check-label" for="termsCheck">
+                Agree <a href="#" class="text-warning">Terms & Conditions</a>
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="col-md-12 text-center" data-aos="fade-up">
+            <button type="submit" class="btn btn-primary btn-lg">
+              Register now!
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- Logo and Address Section -->
+          <div class="col-md-4 footer-logo">
+            <img src="../assets/logo-1.png" alt="Master Pay Logo" />
+            <p>
+              PayIndia Technologies Ltd.<br />
+              1234, Example Street, City, State - 123456
+            </p>
+            <p><strong>Call:</strong> +91 9315 943 500</p>
+            <p><strong>Email:</strong> payindia84@gmail.com</p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="col-md-2 footer-nav">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/services/">Services</a></li>
+              <li><a href="/about-us/">About Us</a></li>
+              <li><a href="/contact-us/">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Other Links -->
+          <div class="col-md-3 footer-other-links">
+            <h4>Other Links</h4>
+            <ul>
+              <li><a href="#signup">Make PayIndia your Digital Dost</a></li>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
+              <li><a href="/terms-and-conditions/">Terms & Conditions</a></li>
+              <!-- <li><a href="#">Refund & Cancellation Policy</a></li> -->
+            </ul>
+          </div>
+
+          <!-- Social Media and Download Section -->
+          <div class="col-md-3 footer-social">
+            <h4>Connect with Us</h4>
+            <div class="social-icons mb-3">
+              <a href="#"
+                ><img src="/assets/Facebook.png" style="width: 40px"
+              /></a>
+              <a href="#"
+                ><img src="/assets/LinkedIn.png" style="width: 40px"
+              /></a>
+              <a href="#"><img src="/assets/X.png" style="width: 40px" /></a>
+              <a href="#"
+                ><img src="/assets/Instagram.png" style="width: 40px"
+              /></a>
+            </div>
+            <h4>Download Mobile App</h4>
+            <a
+              href="https://play.google.com/store/search?q=Bos%20pay&c=apps&hl=en"
+              ><img
+                src="../assets/playstore-icon.svg"
+                alt="Google Play Store"
+                class="img-fluid"
+                style="height: 50px"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 PayIndia Technologies Ltd. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        offset: 100,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
